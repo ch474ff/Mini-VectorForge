@@ -1,0 +1,27 @@
+
+# Build directories
+/build/
+/cmake-build/
+/cmake-build-*/
+
+# Executables and object files
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.so
+
+# Generated event logs
+/data/*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Testing/
